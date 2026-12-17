@@ -1,0 +1,4 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+USER_DATA.csv
